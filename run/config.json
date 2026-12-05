@@ -1,0 +1,11 @@
+{
+ "name": "treasury-watch (use case #21 demo, testnet payments)",
+ "assets": ["ETH", "BTC", "SOL"],
+ "wallets": [
+  { "label": "Binance 14 USDC (ethereum)", "address": "0x28C6c06298d514Db089934071355E5743bf21d60", "chain": "ethereum", "token": "USDC", "alertAbs": 1000000 },
+  { "label": "Binance 14 ETH (ethereum)", "address": "0x28C6c06298d514Db089934071355E5743bf21d60", "chain": "ethereum", "token": "", "alertAbs": 500 }
+ ],
+ "thresholds": { "pricePct": 1.5, "priceAgreePct": 1.5 },
+ "budget": { "perCycleUusdc": 60000, "perDayUusdc": 500000 },
+ "pricePerAskUusdc": 10000
+}

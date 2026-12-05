@@ -1,0 +1,16 @@
+{
+  "name": "treasury-watch",
+  "version": "0.1.0",
+  "description": "A scheduled agent that buys crypto-treasury intelligence through Telegraph within a set budget, checks every paid answer against a free source, and alerts the owner. Testnet.",
+  "type": "module",
+  "bin": { "treasury-watch": "src/watch-cli.mjs" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "score": "node scripts/score.mjs",
+    "replay": "node src/replay.mjs",
+    "receipts": "node scripts/recheck-receipts.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "viem": "2.58.0" },
+  "license": "MIT"
+}
